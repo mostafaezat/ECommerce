@@ -1,0 +1,52 @@
+2026-05-06 15:46:39.729 +03:00 [INF] HTTP GET /favicon.ico responded 404 in 3728.4384 ms
+2026-05-06 15:48:32.279 +03:00 [ERR] Unable to connect to the SPA development server at 'http://localhost:4200'.
+2026-05-06 16:23:41.297 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 205.6457 ms
+2026-05-06 16:23:43.720 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 1.6662 ms
+2026-05-06 16:24:04.249 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 10.1481 ms
+2026-05-06 16:38:20.503 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 24.6584 ms
+2026-05-06 16:39:14.276 +03:00 [INF] HTTP GET /swagger responded 404 in 309.7262 ms
+2026-05-06 16:39:17.007 +03:00 [INF] HTTP GET /swagger responded 404 in 0.9421 ms
+2026-05-06 16:40:05.014 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 5.9608 ms
+2026-05-06 16:40:05.029 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 5.8200 ms
+2026-05-06 16:40:23.636 +03:00 [INF] HTTP GET /swagger responded 404 in 0.2591 ms
+2026-05-06 16:40:34.870 +03:00 [INF] HTTP GET /api/swagger responded 404 in 0.2366 ms
+2026-05-06 16:40:37.773 +03:00 [INF] HTTP GET /api/ responded 404 in 0.7673 ms
+2026-05-06 16:40:43.229 +03:00 [INF] HTTP GET /api responded 404 in 0.2195 ms
+2026-05-06 17:00:20.057 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 62.3905 ms
+2026-05-06 17:00:20.844 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 404.6073 ms
+2026-05-06 17:00:29.764 +03:00 [INF] HTTP OPTIONS /api/auth/login responded 204 in 223.4167 ms
+2026-05-06 17:00:31.560 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 79.2168 ms
+2026-05-06 17:00:58.960 +03:00 [INF] HTTP GET /swagger responded 404 in 14.4307 ms
+2026-05-06 17:01:04.044 +03:00 [INF] HTTP GET /api responded 404 in 0.5313 ms
+2026-05-06 17:01:22.096 +03:00 [INF] HTTP GET /api responded 404 in 0.2658 ms
+2026-05-06 17:06:42.976 +03:00 [INF] HTTP POST /api/auth/login responded 404 in 112.2816 ms
+2026-05-06 17:14:31.520 +03:00 [INF] Processing request: LoginCommand
+2026-05-06 17:14:32.100 +03:00 [INF] Completed request: LoginCommand
+2026-05-06 17:14:32.154 +03:00 [INF] HTTP POST /api/auth/login responded 200 in 1029.9718 ms
+2026-05-06 17:14:32.472 +03:00 [INF] Processing request: GetCategoriesQuery
+2026-05-06 17:14:32.476 +03:00 [INF] Processing request: GetCouponsQuery
+2026-05-06 17:14:32.503 +03:00 [INF] Processing request: GetOrdersQuery
+2026-05-06 17:14:32.506 +03:00 [INF] Processing request: GetProductsQuery
+2026-05-06 17:14:33.077 +03:00 [INF] Completed request: GetCategoriesQuery
+2026-05-06 17:14:33.165 +03:00 [INF] HTTP GET /api/categories responded 200 in 878.3151 ms
+2026-05-06 17:14:33.263 +03:00 [INF] Completed request: GetCouponsQuery
+2026-05-06 17:14:33.342 +03:00 [INF] Completed request: GetOrdersQuery
+2026-05-06 17:14:33.374 +03:00 [INF] HTTP GET /api/orders responded 200 in 1087.2470 ms
+2026-05-06 17:14:33.375 +03:00 [INF] HTTP GET /api/coupons responded 200 in 1088.2438 ms
+2026-05-06 17:14:33.423 +03:00 [INF] Completed request: GetProductsQuery
+2026-05-06 17:14:33.451 +03:00 [INF] HTTP GET /api/products responded 200 in 1163.5182 ms
+2026-05-06 17:14:45.267 +03:00 [INF] Processing request: GetCategoriesQuery
+2026-05-06 17:14:45.271 +03:00 [INF] Processing request: GetProductsQuery
+2026-05-06 17:14:45.291 +03:00 [INF] Completed request: GetCategoriesQuery
+2026-05-06 17:14:45.295 +03:00 [INF] HTTP GET /api/categories responded 200 in 45.7506 ms
+2026-05-06 17:14:45.310 +03:00 [INF] Completed request: GetProductsQuery
+2026-05-06 17:14:45.313 +03:00 [INF] HTTP GET /api/products responded 200 in 69.4384 ms
+2026-05-06 17:14:46.626 +03:00 [INF] Processing request: GetCategoriesQuery
+2026-05-06 17:14:46.639 +03:00 [INF] Completed request: GetCategoriesQuery
+2026-05-06 17:14:46.642 +03:00 [INF] HTTP GET /api/categories responded 200 in 17.6724 ms
+2026-05-06 17:14:47.364 +03:00 [INF] Processing request: GetOrdersQuery
+2026-05-06 17:14:47.409 +03:00 [INF] Completed request: GetOrdersQuery
+2026-05-06 17:14:47.411 +03:00 [INF] HTTP GET /api/orders responded 200 in 49.3259 ms
+2026-05-06 17:14:48.240 +03:00 [INF] Processing request: GetCouponsQuery
+2026-05-06 17:14:48.252 +03:00 [INF] Completed request: GetCouponsQuery
+2026-05-06 17:14:48.255 +03:00 [INF] HTTP GET /api/coupons responded 200 in 16.2288 ms

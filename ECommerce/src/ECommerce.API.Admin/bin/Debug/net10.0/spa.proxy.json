@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "http://localhost:4200",
+"RedirectUrl": "",
+"LaunchCommand": "npm start",
+"WorkingDirectory": "D:\\test API\\New folder (2)\\ECommerce\\src\\ECommerce.API.Admin\\..\\..\\admin-panel\\",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

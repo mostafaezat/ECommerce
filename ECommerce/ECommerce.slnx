@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ECommerce.API.Admin/ECommerce.API.Admin.csproj" />
+    <Project Path="src/ECommerce.API.Public/ECommerce.API.Public.csproj" />
+    <Project Path="src/ECommerce.Application/ECommerce.Application.csproj" />
+    <Project Path="src/ECommerce.Domain/ECommerce.Domain.csproj" />
+    <Project Path="src/ECommerce.Infrastructure/ECommerce.Infrastructure.csproj" />
+  </Folder>
+</Solution>
